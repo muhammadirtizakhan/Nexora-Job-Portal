@@ -2719,3 +2719,47 @@ body, html { overflow-x: hidden; }
     .nx-card { padding: 20px 16px; border-radius: 18px; }
     #authModalInner, #profileModalInner, #applyModalInner { margin: 0 0.5rem; }
 }
+
+/* Nexorasolvex Branding */
+
+.portal-brand-link {
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.portal-brand-link img {
+    display: block;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Footer Layout */
+
+.portal-footer-main {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.portal-footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+    .portal-footer-main {
+        flex-direction: column;
+    }
+
+    .portal-footer-brand {
+        align-items: center;
+        text-align: center;
+    }
+}
